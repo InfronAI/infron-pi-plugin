@@ -1,0 +1,25 @@
+{
+  "name": "infron-pi-plugin",
+  "version": "0.2.0",
+  "description": "Integrate Infron text, media and search APIs, choose models, configure routing and recover asynchronous jobs.",
+  "license": "MIT",
+  "author": "InfronAI",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/InfronAI/infron-pi-plugin.git"
+  },
+  "homepage": "https://github.com/InfronAI/infron-pi-plugin#readme",
+  "keywords": [
+    "pi-package",
+    "infron",
+    "agent-skills"
+  ],
+  "files": [
+    "skills"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  }
+}
